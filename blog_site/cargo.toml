@@ -1,0 +1,24 @@
+[package]
+name = "blog-rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+askama = { version = "0.12", features = ["markdown"] }
+chrono = { version = "0.4", features = ["serde"] }
+tower-http = { version = "0.5", features = ["fs"] }
+
+[dependencies.sqlx]
+version = "0.7"
+features = ["runtime-tokio", "macros", "postgres", "chrono"]
+
+
+[[bin]]
+name = "blog-rs"
+path = "src/main.rs"
+
+[[bind]]
+name = "markd"
+path = "src/bin/markd.rs"
