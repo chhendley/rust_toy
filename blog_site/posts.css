@@ -1,0 +1,100 @@
+body {
+    background: linear-gradient(135deg, #d0d7db 0%, #e4e5e6 100%);
+    color: #2e4159;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    letter-spacing: 0.01em;
+}
+
+#Post {
+    background: #edf3f6;
+    color: #2e4159;
+    border-radius: 20px;
+    padding: 2.5em 2em;
+    max-width: 700px;
+    margin: 3em auto;
+    box-shadow: 0 8px 32px rgba(46,65,89,0.12), 0 1.5px 6px rgba(60,138,174,0.09);
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+#Post:hover {
+    box-shadow: 0 16px 48px rgba(46,65,89,0.18), 0 2px 8px rgba(60,138,174,0.12);
+    transform: translateY(-6px) scale(1.01);
+}
+
+h1, h2, h3 {
+    font-family: 'Merriweather', serif;
+    color: #495b6c;
+    letter-spacing: 0.03em;
+}
+h1 {
+    font-size: 2.6rem;
+    margin-bottom: 0.2em;
+}
+h2 {
+    font-size: 1.5rem;
+    margin-top: 2em;
+    margin-bottom: 0.5em;
+}
+h3 {
+    font-size: 1.15rem;
+    margin-top: 1.5em;
+    margin-bottom: 0.4em;
+}
+
+a {
+    color: #5d82a2;
+    text-decoration: none;
+    border-bottom: 1.5px solid #b4c4df;
+    transition: color 0.2s, border-bottom-color 0.2s;
+}
+a:hover {
+    color: #27567d;
+    border-bottom-color: #5d82a2;
+    text-shadow: 0 2px 8px rgba(93,130,162,0.10);
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+    background: #e5ecef;
+    border-radius: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: #b8c2ca;
+    border-radius: 8px;
+}
+
+.button, button {
+    background: linear-gradient(90deg, #d0d7db, #99a3b3);
+    color: #27567d;
+    border: none;
+    border-radius: 10px;
+    padding: 0.7em 2em;
+    box-shadow: 0 2px 6px rgba(60,138,174,0.08);
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.15s, box-shadow 0.3s;
+}
+.button:hover, button:hover {
+    background: linear-gradient(90deg, #99a3b3 0%, #d0d7db 100%);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 3px 11px rgba(60,138,174,0.16);
+}
+
+code, pre {
+    background: #f3f6fa;
+    padding: 0.2em 0.4em;
+    border-radius: 4px;
+    font-family: 'Fira Mono', 'Consolas', monospace;
+    color: #476d85;
+}
+
+/* Optional subtle fade-in animation */
+#Post, h1, h2, h3, p, a {
+    animation: fadeIn 0.8s cubic-bezier(0.4,0.14,0.3,1.18);
+}
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(40px);}
+    100% { opacity: 1; transform: none;}
+}
