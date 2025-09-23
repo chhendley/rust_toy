@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>{% block title %}{{ post_title }}{% endblock %}</title>
+        <link href="https://fonts.googleapis.com/css?family=Merriweather:400,700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Fira+Mono:400,500&display=swap" rel="stylesheet">
+        <link href="/assets/posts.css" rel="stylesheet" type="text/css"/>
+        {% block head %}{% endblock %}
+    </head>
+    <body>
+        <div id="Post">
+            {% block post %}{% endblock %}
+        </div>
+    </body>
+</html>
